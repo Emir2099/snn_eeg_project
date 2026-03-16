@@ -1,0 +1,92 @@
+{
+  "lstm": {
+    "accuracy": 28.991060025542783,
+    "training_time": 732.1490790843964,
+    "parameters": 218436
+  },
+  "snn_direct": {
+    "accuracy": 25.15964240102171,
+    "training_time": 42.4036021232605,
+    "parameters": 11460
+  },
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "data_summary": {
+    "subject_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "per_subject": [
+      {
+        "subject_id": 1,
+        "data_source": "real",
+        "eval_mode": "train_split",
+        "eval_label_file": null
+      },
+      {
+        "subject_id": 2,
+        "data_source": "real",
+        "eval_mode": "train_split",
+        "eval_label_file": null
+      },
+      {
+        "subject_id": 3,
+        "data_source": "real",
+        "eval_mode": "train_split",
+        "eval_label_file": null
+      },
+      {
+        "subject_id": 4,
+        "data_source": "real",
+        "eval_mode": "train_split",
+        "eval_label_file": null
+      },
+      {
+        "subject_id": 5,
+        "data_source": "real",
+        "eval_mode": "train_split",
+        "eval_label_file": null
+      },
+      {
+        "subject_id": 6,
+        "data_source": "real",
+        "eval_mode": "train_split",
+        "eval_label_file": null
+      },
+      {
+        "subject_id": 7,
+        "data_source": "real",
+        "eval_mode": "train_split",
+        "eval_label_file": null
+      },
+      {
+        "subject_id": 8,
+        "data_source": "real",
+        "eval_mode": "train_split",
+        "eval_label_file": null
+      },
+      {
+        "subject_id": 9,
+        "data_source": "real",
+        "eval_mode": "train_split",
+        "eval_label_file": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model_type": "ANN (CNN)",
+  "best_test_accuracy": 99.35,
+  "final_test_accuracy": 99.35,
+  "total_training_time_sec": 276.25576734542847,
+  "inference_time_sec": 6.142023324966431,
+  "total_parameters": 824458,
+  "epochs": 10,
+  "device": "cpu"
+}

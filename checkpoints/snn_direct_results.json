@@ -1,0 +1,17 @@
+{
+  "model_type": "SNN (Direct Training, STBP)",
+  "T": 4,
+  "tau": 2.0,
+  "best_test_accuracy": 99.39,
+  "final_test_accuracy": 99.39,
+  "total_training_time_sec": 3506.973428249359,
+  "inference_time_sec": 12.405500650405884,
+  "avg_synops_per_sample": 6713.9521484375,
+  "estimated_energy_fJ_per_sample": 67139.521484375,
+  "layer_synops": {
+    "features.2": 3801131.0,
+    "features.6": 2770631.0,
+    "classifier.2": 303325.0
+  },
+  "total_parameters": 824650
+}

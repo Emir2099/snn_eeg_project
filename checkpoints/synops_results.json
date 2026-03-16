@@ -1,0 +1,191 @@
+[
+  {
+    "subject_id": 1,
+    "synops_by_T": {
+      "8": {
+        "synops_per_sample": 3780.28,
+        "estimated_energy_fJ": 37802.81
+      },
+      "16": {
+        "synops_per_sample": 10870.19,
+        "estimated_energy_fJ": 108701.88
+      },
+      "32": {
+        "synops_per_sample": 25576.47,
+        "estimated_energy_fJ": 255764.69
+      },
+      "64": {
+        "synops_per_sample": 55239.47,
+        "estimated_energy_fJ": 552394.69
+      }
+    }
+  },
+  {
+    "subject_id": 2,
+    "synops_by_T": {
+      "8": {
+        "synops_per_sample": 3173.88,
+        "estimated_energy_fJ": 31738.75
+      },
+      "16": {
+        "synops_per_sample": 9387.91,
+        "estimated_energy_fJ": 93879.06
+      },
+      "32": {
+        "synops_per_sample": 22515.91,
+        "estimated_energy_fJ": 225159.06
+      },
+      "64": {
+        "synops_per_sample": 49166.88,
+        "estimated_energy_fJ": 491668.75
+      }
+    }
+  },
+  {
+    "subject_id": 3,
+    "synops_by_T": {
+      "8": {
+        "synops_per_sample": 5055.75,
+        "estimated_energy_fJ": 50557.5
+      },
+      "16": {
+        "synops_per_sample": 13523.53,
+        "estimated_energy_fJ": 135235.31
+      },
+      "32": {
+        "synops_per_sample": 30903.44,
+        "estimated_energy_fJ": 309034.38
+      },
+      "64": {
+        "synops_per_sample": 65877.94,
+        "estimated_energy_fJ": 658779.38
+      }
+    }
+  },
+  {
+    "subject_id": 4,
+    "synops_by_T": {
+      "8": {
+        "synops_per_sample": 3771.38,
+        "estimated_energy_fJ": 37713.75
+      },
+      "16": {
+        "synops_per_sample": 10571.62,
+        "estimated_energy_fJ": 105716.25
+      },
+      "32": {
+        "synops_per_sample": 24695.75,
+        "estimated_energy_fJ": 246957.5
+      },
+      "64": {
+        "synops_per_sample": 53243.06,
+        "estimated_energy_fJ": 532430.62
+      }
+    }
+  },
+  {
+    "subject_id": 5,
+    "synops_by_T": {
+      "8": {
+        "synops_per_sample": 4755.53,
+        "estimated_energy_fJ": 47555.31
+      },
+      "16": {
+        "synops_per_sample": 13462.09,
+        "estimated_energy_fJ": 134620.94
+      },
+      "32": {
+        "synops_per_sample": 31672.34,
+        "estimated_energy_fJ": 316723.44
+      },
+      "64": {
+        "synops_per_sample": 68506.0,
+        "estimated_energy_fJ": 685060.0
+      }
+    }
+  },
+  {
+    "subject_id": 6,
+    "synops_by_T": {
+      "8": {
+        "synops_per_sample": 2542.81,
+        "estimated_energy_fJ": 25428.12
+      },
+      "16": {
+        "synops_per_sample": 7667.94,
+        "estimated_energy_fJ": 76679.38
+      },
+      "32": {
+        "synops_per_sample": 18542.47,
+        "estimated_energy_fJ": 185424.69
+      },
+      "64": {
+        "synops_per_sample": 40636.66,
+        "estimated_energy_fJ": 406366.56
+      }
+    }
+  },
+  {
+    "subject_id": 7,
+    "synops_by_T": {
+      "8": {
+        "synops_per_sample": 3192.41,
+        "estimated_energy_fJ": 31924.06
+      },
+      "16": {
+        "synops_per_sample": 9236.72,
+        "estimated_energy_fJ": 92367.19
+      },
+      "32": {
+        "synops_per_sample": 21747.88,
+        "estimated_energy_fJ": 217478.75
+      },
+      "64": {
+        "synops_per_sample": 46983.31,
+        "estimated_energy_fJ": 469833.12
+      }
+    }
+  },
+  {
+    "subject_id": 8,
+    "synops_by_T": {
+      "8": {
+        "synops_per_sample": 3646.97,
+        "estimated_energy_fJ": 36469.69
+      },
+      "16": {
+        "synops_per_sample": 10323.0,
+        "estimated_energy_fJ": 103230.0
+      },
+      "32": {
+        "synops_per_sample": 24091.88,
+        "estimated_energy_fJ": 240918.75
+      },
+      "64": {
+        "synops_per_sample": 51837.12,
+        "estimated_energy_fJ": 518371.25
+      }
+    }
+  },
+  {
+    "subject_id": 9,
+    "synops_by_T": {
+      "8": {
+        "synops_per_sample": 5673.88,
+        "estimated_energy_fJ": 56738.75
+      },
+      "16": {
+        "synops_per_sample": 14949.53,
+        "estimated_energy_fJ": 149495.31
+      },
+      "32": {
+        "synops_per_sample": 34000.97,
+        "estimated_energy_fJ": 340009.69
+      },
+      "64": {
+        "synops_per_sample": 72370.56,
+        "estimated_energy_fJ": 723705.62
+      }
+    }
+  }
+]

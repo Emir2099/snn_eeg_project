@@ -1,0 +1,44 @@
+[
+  {
+    "T": 4,
+    "accuracy": 9.36,
+    "inference_time_sec": 18.66948103904724,
+    "avg_synops_per_sample": 1421.1854,
+    "estimated_energy_nJ": 14211.854000000001
+  },
+  {
+    "T": 8,
+    "accuracy": 96.49,
+    "inference_time_sec": 24.466769218444824,
+    "avg_synops_per_sample": 5827.8443,
+    "estimated_energy_nJ": 58278.443
+  },
+  {
+    "T": 16,
+    "accuracy": 99.11,
+    "inference_time_sec": 39.85408353805542,
+    "avg_synops_per_sample": 18747.8699,
+    "estimated_energy_nJ": 187478.69900000002
+  },
+  {
+    "T": 32,
+    "accuracy": 99.31,
+    "inference_time_sec": 68.05398845672607,
+    "avg_synops_per_sample": 45575.9373,
+    "estimated_energy_nJ": 455759.373
+  },
+  {
+    "T": 64,
+    "accuracy": 99.34,
+    "inference_time_sec": 129.08591985702515,
+    "avg_synops_per_sample": 98380.8842,
+    "estimated_energy_nJ": 983808.842
+  },
+  {
+    "T": 100,
+    "accuracy": 99.37,
+    "inference_time_sec": 199.09879207611084,
+    "avg_synops_per_sample": 158870.3046,
+    "estimated_energy_nJ": 1588703.046
+  }
+]

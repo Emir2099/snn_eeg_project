@@ -1,0 +1,4 @@
+Model,Test Accuracy (%),Inference Time (s),SynOps/sample,Est. Energy (fJ/sample),Parameters
+ANN (CNN),99.35,6.142,N/A (MACs),"~44,000 (MACs@10pJ)","824,458"
+SNN ANN2SNN (T=100),99.37,199.099,158870.3,1588703.0,Same as ANN
+SNN Direct (T=4),99.39,12.406,6714.0,67139.5,"824,650"
