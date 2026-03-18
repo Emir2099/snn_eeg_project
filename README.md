@@ -19,6 +19,7 @@ These scripts establish the mathematical baseline and validate the PyTorch and S
 These scripts represent the main research application applying SNNs to the **BCI Competition IV-2a Dataset** (9 subjects, 22 EEG channels, 4 motor imagery classes).
 *   **`05_eeg_snn_pipeline.py`**: The central application. It loads `.gdf` EEG data using `mne`, preprocesses it (bandpass filtering, epoching), and trains several models (LSTM, baseline SNN, and SNN-EEGNet) across all 9 subjects.
 *   **`06_measure_synops.py`**: The analytical script. It calculates the theoretical hardware efficiency of the models by measuring Multiply-Accumulate operations (MACs) for standard ANNs and Synaptic Operations (SynOps) for SNNs across various time-steps (T).
+*   **`statistical_tests.py`**: Runs Wilcoxon signed-rank tests on the previously computed EEG accuracy results to determine statistical significance between the different models.
 
 ## 📊 Data Directory Structure
 To run the EEG pipeline, ensure your BCI Competition data is placed properly:
@@ -40,7 +41,7 @@ pip install torch torchvision
 pip install spikingjelly
 pip install mne
 pip install thop          # Required for MAC profiling in Script 06
-pip install scikit-learn pandas matplotlib
+pip install scikit-learn pandas matplotlib scipy
 ```
 
 *(Note: The code dynamically detects if `cuda` is available. If using CPU, things will run fine but slower).*
@@ -61,6 +62,7 @@ You can skip 01-04 and run directly:
 ```bash
 python FIRST/05_eeg_snn_pipeline.py
 python FIRST/06_measure_synops.py
+python FIRST/statistical_tests.py
 ```
 
 ## 📈 Outputs & Checkpoints
