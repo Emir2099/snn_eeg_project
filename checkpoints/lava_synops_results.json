@@ -1,0 +1,270 @@
+{
+  "framework": "Intel Lava SDK (CPU simulation)",
+  "lava_version": "(unavailable)",
+  "energy_model": "10 fJ/SynOp (Merolla et al. 2014, Intel Loihi)",
+  "backend": "Loihi2SimCfg (CPU)",
+  "note": "Loihi2HwCfg (real hardware) requires INRC membership",
+  "results": [
+    {
+      "subject_id": 1,
+      "synops_by_T": {
+        "8": {
+          "synops_per_sample": 3544.12,
+          "energy_fJ": 35441.25,
+          "energy_pJ": 35.4412,
+          "method": "lava_cpu_sim"
+        },
+        "16": {
+          "synops_per_sample": 10370.12,
+          "energy_fJ": 103701.25,
+          "energy_pJ": 103.7013,
+          "method": "lava_cpu_sim"
+        },
+        "32": {
+          "synops_per_sample": 24559.0,
+          "energy_fJ": 245590.0,
+          "energy_pJ": 245.59,
+          "method": "lava_cpu_sim"
+        },
+        "64": {
+          "synops_per_sample": 53198.34,
+          "energy_fJ": 531983.44,
+          "energy_pJ": 531.9834,
+          "method": "lava_cpu_sim"
+        }
+      }
+    },
+    {
+      "subject_id": 2,
+      "synops_by_T": {
+        "8": {
+          "synops_per_sample": 3121.38,
+          "energy_fJ": 31213.75,
+          "energy_pJ": 31.2138,
+          "method": "lava_cpu_sim"
+        },
+        "16": {
+          "synops_per_sample": 9209.69,
+          "energy_fJ": 92096.88,
+          "energy_pJ": 92.0969,
+          "method": "lava_cpu_sim"
+        },
+        "32": {
+          "synops_per_sample": 22085.09,
+          "energy_fJ": 220850.94,
+          "energy_pJ": 220.8509,
+          "method": "lava_cpu_sim"
+        },
+        "64": {
+          "synops_per_sample": 48225.75,
+          "energy_fJ": 482257.5,
+          "energy_pJ": 482.2575,
+          "method": "lava_cpu_sim"
+        }
+      }
+    },
+    {
+      "subject_id": 3,
+      "synops_by_T": {
+        "8": {
+          "synops_per_sample": 4926.62,
+          "energy_fJ": 49266.25,
+          "energy_pJ": 49.2662,
+          "method": "lava_cpu_sim"
+        },
+        "16": {
+          "synops_per_sample": 13290.03,
+          "energy_fJ": 132900.31,
+          "energy_pJ": 132.9003,
+          "method": "lava_cpu_sim"
+        },
+        "32": {
+          "synops_per_sample": 30438.19,
+          "energy_fJ": 304381.88,
+          "energy_pJ": 304.3819,
+          "method": "lava_cpu_sim"
+        },
+        "64": {
+          "synops_per_sample": 64934.47,
+          "energy_fJ": 649344.69,
+          "energy_pJ": 649.3447,
+          "method": "lava_cpu_sim"
+        }
+      }
+    },
+    {
+      "subject_id": 4,
+      "synops_by_T": {
+        "8": {
+          "synops_per_sample": 3134.84,
+          "energy_fJ": 31348.44,
+          "energy_pJ": 31.3484,
+          "method": "lava_cpu_sim"
+        },
+        "16": {
+          "synops_per_sample": 9183.03,
+          "energy_fJ": 91830.31,
+          "energy_pJ": 91.8303,
+          "method": "lava_cpu_sim"
+        },
+        "32": {
+          "synops_per_sample": 21830.91,
+          "energy_fJ": 218309.06,
+          "energy_pJ": 218.3091,
+          "method": "lava_cpu_sim"
+        },
+        "64": {
+          "synops_per_sample": 47443.84,
+          "energy_fJ": 474438.44,
+          "energy_pJ": 474.4384,
+          "method": "lava_cpu_sim"
+        }
+      }
+    },
+    {
+      "subject_id": 5,
+      "synops_by_T": {
+        "8": {
+          "synops_per_sample": 4541.12,
+          "energy_fJ": 45411.25,
+          "energy_pJ": 45.4113,
+          "method": "lava_cpu_sim"
+        },
+        "16": {
+          "synops_per_sample": 13022.12,
+          "energy_fJ": 130221.25,
+          "energy_pJ": 130.2212,
+          "method": "lava_cpu_sim"
+        },
+        "32": {
+          "synops_per_sample": 30808.16,
+          "energy_fJ": 308081.56,
+          "energy_pJ": 308.0816,
+          "method": "lava_cpu_sim"
+        },
+        "64": {
+          "synops_per_sample": 66828.94,
+          "energy_fJ": 668289.38,
+          "energy_pJ": 668.2894,
+          "method": "lava_cpu_sim"
+        }
+      }
+    },
+    {
+      "subject_id": 6,
+      "synops_by_T": {
+        "8": {
+          "synops_per_sample": 2864.47,
+          "energy_fJ": 28644.69,
+          "energy_pJ": 28.6447,
+          "method": "lava_cpu_sim"
+        },
+        "16": {
+          "synops_per_sample": 8394.31,
+          "energy_fJ": 83943.12,
+          "energy_pJ": 83.9431,
+          "method": "lava_cpu_sim"
+        },
+        "32": {
+          "synops_per_sample": 20029.19,
+          "energy_fJ": 200291.88,
+          "energy_pJ": 200.2919,
+          "method": "lava_cpu_sim"
+        },
+        "64": {
+          "synops_per_sample": 43600.28,
+          "energy_fJ": 436002.81,
+          "energy_pJ": 436.0028,
+          "method": "lava_cpu_sim"
+        }
+      }
+    },
+    {
+      "subject_id": 7,
+      "synops_by_T": {
+        "8": {
+          "synops_per_sample": 3690.06,
+          "energy_fJ": 36900.62,
+          "energy_pJ": 36.9006,
+          "method": "lava_cpu_sim"
+        },
+        "16": {
+          "synops_per_sample": 10305.03,
+          "energy_fJ": 103050.31,
+          "energy_pJ": 103.0503,
+          "method": "lava_cpu_sim"
+        },
+        "32": {
+          "synops_per_sample": 23918.91,
+          "energy_fJ": 239189.06,
+          "energy_pJ": 239.1891,
+          "method": "lava_cpu_sim"
+        },
+        "64": {
+          "synops_per_sample": 51333.59,
+          "energy_fJ": 513335.94,
+          "energy_pJ": 513.3359,
+          "method": "lava_cpu_sim"
+        }
+      }
+    },
+    {
+      "subject_id": 8,
+      "synops_by_T": {
+        "8": {
+          "synops_per_sample": 3572.78,
+          "energy_fJ": 35727.81,
+          "energy_pJ": 35.7278,
+          "method": "lava_cpu_sim"
+        },
+        "16": {
+          "synops_per_sample": 10163.53,
+          "energy_fJ": 101635.31,
+          "energy_pJ": 101.6353,
+          "method": "lava_cpu_sim"
+        },
+        "32": {
+          "synops_per_sample": 23764.25,
+          "energy_fJ": 237642.5,
+          "energy_pJ": 237.6425,
+          "method": "lava_cpu_sim"
+        },
+        "64": {
+          "synops_per_sample": 51184.12,
+          "energy_fJ": 511841.25,
+          "energy_pJ": 511.8413,
+          "method": "lava_cpu_sim"
+        }
+      }
+    },
+    {
+      "subject_id": 9,
+      "synops_by_T": {
+        "8": {
+          "synops_per_sample": 5686.22,
+          "energy_fJ": 56862.19,
+          "energy_pJ": 56.8622,
+          "method": "lava_cpu_sim"
+        },
+        "16": {
+          "synops_per_sample": 14979.09,
+          "energy_fJ": 149790.94,
+          "energy_pJ": 149.7909,
+          "method": "lava_cpu_sim"
+        },
+        "32": {
+          "synops_per_sample": 34064.5,
+          "energy_fJ": 340645.0,
+          "energy_pJ": 340.645,
+          "method": "lava_cpu_sim"
+        },
+        "64": {
+          "synops_per_sample": 72497.97,
+          "energy_fJ": 724979.69,
+          "energy_pJ": 724.9797,
+          "method": "lava_cpu_sim"
+        }
+      }
+    }
+  ]
+}
