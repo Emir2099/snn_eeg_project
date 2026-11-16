@@ -1,0 +1,283 @@
+{
+  "per_subject_accuracy": [
+    {
+      "subject": 1,
+      "n_test": 55,
+      "EEGNet": 72.73,
+      "ANN2SNN": 70.91,
+      "SNN_Direct": 67.27
+    },
+    {
+      "subject": 2,
+      "n_test": 51,
+      "EEGNet": 41.18,
+      "ANN2SNN": 35.29,
+      "SNN_Direct": 41.18
+    },
+    {
+      "subject": 3,
+      "n_test": 56,
+      "EEGNet": 91.07,
+      "ANN2SNN": 87.5,
+      "SNN_Direct": 75.0
+    },
+    {
+      "subject": 4,
+      "n_test": 55,
+      "EEGNet": 52.73,
+      "ANN2SNN": 43.64,
+      "SNN_Direct": 41.82
+    },
+    {
+      "subject": 5,
+      "n_test": 45,
+      "EEGNet": 40.0,
+      "ANN2SNN": 35.56,
+      "SNN_Direct": 42.22
+    },
+    {
+      "subject": 6,
+      "n_test": 54,
+      "EEGNet": 46.3,
+      "ANN2SNN": 40.74,
+      "SNN_Direct": 42.59
+    },
+    {
+      "subject": 7,
+      "n_test": 57,
+      "EEGNet": 75.44,
+      "ANN2SNN": 70.18,
+      "SNN_Direct": 49.12
+    },
+    {
+      "subject": 8,
+      "n_test": 52,
+      "EEGNet": 90.38,
+      "ANN2SNN": 82.69,
+      "SNN_Direct": 76.92
+    },
+    {
+      "subject": 9,
+      "n_test": 32,
+      "EEGNet": 78.12,
+      "ANN2SNN": 75.0,
+      "SNN_Direct": 59.38
+    }
+  ],
+  "confusion_matrices": {
+    "EEGNet": [
+      [
+        81,
+        18,
+        9,
+        7
+      ],
+      [
+        19,
+        78,
+        8,
+        13
+      ],
+      [
+        15,
+        13,
+        69,
+        17
+      ],
+      [
+        8,
+        13,
+        18,
+        71
+      ]
+    ],
+    "ANN2SNN": [
+      [
+        80,
+        19,
+        7,
+        9
+      ],
+      [
+        24,
+        73,
+        8,
+        13
+      ],
+      [
+        20,
+        16,
+        62,
+        16
+      ],
+      [
+        13,
+        14,
+        23,
+        60
+      ]
+    ],
+    "SNN_Direct": [
+      [
+        82,
+        16,
+        11,
+        6
+      ],
+      [
+        23,
+        68,
+        19,
+        8
+      ],
+      [
+        20,
+        36,
+        44,
+        14
+      ],
+      [
+        5,
+        20,
+        27,
+        58
+      ]
+    ]
+  },
+  "classification_reports": {
+    "EEGNet": {
+      "Left Hand": {
+        "precision": 0.6585365853658537,
+        "recall": 0.7043478260869566,
+        "f1-score": 0.680672268907563,
+        "support": 115.0
+      },
+      "Right Hand": {
+        "precision": 0.639344262295082,
+        "recall": 0.6610169491525424,
+        "f1-score": 0.65,
+        "support": 118.0
+      },
+      "Feet": {
+        "precision": 0.6634615384615384,
+        "recall": 0.6052631578947368,
+        "f1-score": 0.6330275229357798,
+        "support": 114.0
+      },
+      "Tongue": {
+        "precision": 0.6574074074074074,
+        "recall": 0.6454545454545455,
+        "f1-score": 0.6513761467889908,
+        "support": 110.0
+      },
+      "accuracy": 0.6542669584245077,
+      "macro avg": {
+        "precision": 0.6546874483824704,
+        "recall": 0.6540206196471953,
+        "f1-score": 0.6537689846580834,
+        "support": 457.0
+      },
+      "weighted avg": {
+        "precision": 0.6545377690751052,
+        "recall": 0.6542669584245077,
+        "f1-score": 0.6538158089405638,
+        "support": 457.0
+      }
+    },
+    "ANN2SNN": {
+      "Left Hand": {
+        "precision": 0.583941605839416,
+        "recall": 0.6956521739130435,
+        "f1-score": 0.6349206349206349,
+        "support": 115.0
+      },
+      "Right Hand": {
+        "precision": 0.5983606557377049,
+        "recall": 0.6186440677966102,
+        "f1-score": 0.6083333333333333,
+        "support": 118.0
+      },
+      "Feet": {
+        "precision": 0.62,
+        "recall": 0.543859649122807,
+        "f1-score": 0.5794392523364486,
+        "support": 114.0
+      },
+      "Tongue": {
+        "precision": 0.6122448979591837,
+        "recall": 0.5454545454545454,
+        "f1-score": 0.5769230769230769,
+        "support": 110.0
+      },
+      "accuracy": 0.6017505470459519,
+      "macro avg": {
+        "precision": 0.6036367898840762,
+        "recall": 0.6009026090717515,
+        "f1-score": 0.5999040743783735,
+        "support": 457.0
+      },
+      "weighted avg": {
+        "precision": 0.6034721681052347,
+        "recall": 0.6017505470459519,
+        "f1-score": 0.6002556227070021,
+        "support": 457.0
+      }
+    },
+    "SNN_Direct": {
+      "Left Hand": {
+        "precision": 0.6307692307692307,
+        "recall": 0.7130434782608696,
+        "f1-score": 0.6693877551020408,
+        "support": 115.0
+      },
+      "Right Hand": {
+        "precision": 0.4857142857142857,
+        "recall": 0.576271186440678,
+        "f1-score": 0.5271317829457365,
+        "support": 118.0
+      },
+      "Feet": {
+        "precision": 0.43564356435643564,
+        "recall": 0.38596491228070173,
+        "f1-score": 0.40930232558139534,
+        "support": 114.0
+      },
+      "Tongue": {
+        "precision": 0.6744186046511628,
+        "recall": 0.5272727272727272,
+        "f1-score": 0.5918367346938775,
+        "support": 110.0
+      },
+      "accuracy": 0.5514223194748359,
+      "macro avg": {
+        "precision": 0.5566364213727787,
+        "recall": 0.5506380760637442,
+        "f1-score": 0.5494146495807626,
+        "support": 457.0
+      },
+      "weighted avg": {
+        "precision": 0.5551469586455335,
+        "recall": 0.5514223194748359,
+        "f1-score": 0.5491108274768867,
+        "support": 457.0
+      }
+    }
+  },
+  "timing": {
+    "EEGNet": {
+      "total_sec_all_subjects": 0.434,
+      "mean_sec_per_subject": 0.048,
+      "mean_ms_per_trial": 0.95
+    },
+    "ANN2SNN": {
+      "total_sec_all_subjects": 27.18,
+      "mean_sec_per_subject": 3.02,
+      "mean_ms_per_trial": 59.476
+    },
+    "SNN_Direct": {
+      "total_sec_all_subjects": 3.592,
+      "mean_sec_per_subject": 0.399,
+      "mean_ms_per_trial": 7.859
+    }
+  }
+}

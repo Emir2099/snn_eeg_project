@@ -1,0 +1,186 @@
+{
+  "protocol": {
+    "experiment": "LOSO cross-subject",
+    "max_epochs": 75,
+    "val_frac": 0.1,
+    "checkpoint_sel": "best validation accuracy (not test)",
+    "T_list": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "normalization": "per-subject (each subject's own mean/std before pooling)",
+    "note": "Max 75 epochs (vs 300 within-subject) justified by larger training pool (~1700 trials vs ~200). SNN Direct LOSO deferred to camera-ready."
+  },
+  "mean_eegnet_loso": 43.58,
+  "std_eegnet_loso": 14.23,
+  "mean_ann2snn_loso": 44.59,
+  "std_ann2snn_loso": 12.79,
+  "chance_level": 25.0,
+  "per_fold": [
+    {
+      "test_subject": 1,
+      "n_train_pool": 1791,
+      "n_val_pool": 199,
+      "n_test": 271,
+      "eegnet_val_acc": 59.8,
+      "eegnet_test_acc": 61.99,
+      "ann2snn_test_by_T": {
+        "8": 53.51,
+        "16": 59.78,
+        "32": 61.62,
+        "64": 62.36
+      },
+      "ann2snn_best_T": "64",
+      "ann2snn_best_test_acc": 62.36,
+      "ann2snn_vs_eegnet_gap": 0.37,
+      "fold_time_min": 6.1
+    },
+    {
+      "test_subject": 2,
+      "n_train_pool": 1806,
+      "n_val_pool": 201,
+      "n_test": 254,
+      "eegnet_val_acc": 60.2,
+      "eegnet_test_acc": 29.53,
+      "ann2snn_test_by_T": {
+        "8": 25.59,
+        "16": 30.31,
+        "32": 29.53,
+        "64": 30.31
+      },
+      "ann2snn_best_T": "16",
+      "ann2snn_best_test_acc": 30.31,
+      "ann2snn_vs_eegnet_gap": 0.79,
+      "fold_time_min": 6.0
+    },
+    {
+      "test_subject": 3,
+      "n_train_pool": 1785,
+      "n_val_pool": 199,
+      "n_test": 277,
+      "eegnet_val_acc": 54.77,
+      "eegnet_test_acc": 57.4,
+      "ann2snn_test_by_T": {
+        "8": 40.79,
+        "16": 48.38,
+        "32": 51.99,
+        "64": 54.87
+      },
+      "ann2snn_best_T": "64",
+      "ann2snn_best_test_acc": 54.87,
+      "ann2snn_vs_eegnet_gap": -2.53,
+      "fold_time_min": 5.8
+    },
+    {
+      "test_subject": 4,
+      "n_train_pool": 1791,
+      "n_val_pool": 199,
+      "n_test": 271,
+      "eegnet_val_acc": 66.33,
+      "eegnet_test_acc": 39.85,
+      "ann2snn_test_by_T": {
+        "8": 39.48,
+        "16": 41.33,
+        "32": 40.96,
+        "64": 40.22
+      },
+      "ann2snn_best_T": "16",
+      "ann2snn_best_test_acc": 41.33,
+      "ann2snn_vs_eegnet_gap": 1.48,
+      "fold_time_min": 5.7
+    },
+    {
+      "test_subject": 5,
+      "n_train_pool": 1834,
+      "n_val_pool": 204,
+      "n_test": 223,
+      "eegnet_val_acc": 67.65,
+      "eegnet_test_acc": 26.91,
+      "ann2snn_test_by_T": {
+        "8": 23.32,
+        "16": 29.6,
+        "32": 28.7,
+        "64": 27.35
+      },
+      "ann2snn_best_T": "16",
+      "ann2snn_best_test_acc": 29.6,
+      "ann2snn_vs_eegnet_gap": 2.69,
+      "fold_time_min": 5.7
+    },
+    {
+      "test_subject": 6,
+      "n_train_pool": 1794,
+      "n_val_pool": 200,
+      "n_test": 267,
+      "eegnet_val_acc": 65.5,
+      "eegnet_test_acc": 29.21,
+      "ann2snn_test_by_T": {
+        "8": 36.7,
+        "16": 34.08,
+        "32": 30.71,
+        "64": 31.09
+      },
+      "ann2snn_best_T": "8",
+      "ann2snn_best_test_acc": 36.7,
+      "ann2snn_vs_eegnet_gap": 7.49,
+      "fold_time_min": 5.6
+    },
+    {
+      "test_subject": 7,
+      "n_train_pool": 1780,
+      "n_val_pool": 198,
+      "n_test": 283,
+      "eegnet_val_acc": 56.57,
+      "eegnet_test_acc": 31.8,
+      "ann2snn_test_by_T": {
+        "8": 28.27,
+        "16": 28.27,
+        "32": 29.33,
+        "64": 30.74
+      },
+      "ann2snn_best_T": "64",
+      "ann2snn_best_test_acc": 30.74,
+      "ann2snn_vs_eegnet_gap": -1.06,
+      "fold_time_min": 5.6
+    },
+    {
+      "test_subject": 8,
+      "n_train_pool": 1803,
+      "n_val_pool": 201,
+      "n_test": 257,
+      "eegnet_val_acc": 58.21,
+      "eegnet_test_acc": 63.04,
+      "ann2snn_test_by_T": {
+        "8": 44.75,
+        "16": 53.7,
+        "32": 57.59,
+        "64": 60.31
+      },
+      "ann2snn_best_T": "64",
+      "ann2snn_best_test_acc": 60.31,
+      "ann2snn_vs_eegnet_gap": -2.72,
+      "fold_time_min": 6.0
+    },
+    {
+      "test_subject": 9,
+      "n_train_pool": 1892,
+      "n_val_pool": 211,
+      "n_test": 158,
+      "eegnet_val_acc": 59.72,
+      "eegnet_test_acc": 52.53,
+      "ann2snn_test_by_T": {
+        "8": 52.53,
+        "16": 50.0,
+        "32": 55.06,
+        "64": 54.43
+      },
+      "ann2snn_best_T": "32",
+      "ann2snn_best_test_acc": 55.06,
+      "ann2snn_vs_eegnet_gap": 2.53,
+      "fold_time_min": 5.7
+    }
+  ],
+  "total_time_min": 52.2
+}

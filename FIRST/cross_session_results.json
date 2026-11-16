@@ -1,0 +1,134 @@
+{
+  "mean_eegnet_E": 55.85,
+  "std_eegnet_E": 20.98,
+  "mean_ann2snn_E": 56.13,
+  "std_ann2snn_E": 20.57,
+  "per_subject": [
+    {
+      "subject": 1,
+      "n_E_raw_trials": 288,
+      "n_E_kept": 281,
+      "eegnet_E_acc": 72.6,
+      "ann2snn_E_by_T": {
+        "8": 47.69,
+        "16": 60.85,
+        "32": 69.4,
+        "64": 70.46
+      },
+      "ann2snn_E_best_T": "64",
+      "ann2snn_E_best_acc": 70.46
+    },
+    {
+      "subject": 2,
+      "n_E_raw_trials": 288,
+      "n_E_kept": 257,
+      "eegnet_E_acc": 30.74,
+      "ann2snn_E_by_T": {
+        "8": 31.52,
+        "16": 30.35,
+        "32": 29.18,
+        "64": 29.96
+      },
+      "ann2snn_E_best_T": "8",
+      "ann2snn_E_best_acc": 31.52
+    },
+    {
+      "subject": 3,
+      "n_E_raw_trials": 288,
+      "n_E_kept": 283,
+      "eegnet_E_acc": 83.39,
+      "ann2snn_E_by_T": {
+        "8": 66.43,
+        "16": 77.74,
+        "32": 82.33,
+        "64": 82.33
+      },
+      "ann2snn_E_best_T": "32",
+      "ann2snn_E_best_acc": 82.33
+    },
+    {
+      "subject": 4,
+      "n_E_raw_trials": 288,
+      "n_E_kept": 262,
+      "eegnet_E_acc": 37.79,
+      "ann2snn_E_by_T": {
+        "8": 33.21,
+        "16": 36.26,
+        "32": 37.4,
+        "64": 37.79
+      },
+      "ann2snn_E_best_T": "64",
+      "ann2snn_E_best_acc": 37.79
+    },
+    {
+      "subject": 5,
+      "n_E_raw_trials": 288,
+      "n_E_kept": 264,
+      "eegnet_E_acc": 25.38,
+      "ann2snn_E_by_T": {
+        "8": 21.59,
+        "16": 25.38,
+        "32": 26.14,
+        "64": 26.89
+      },
+      "ann2snn_E_best_T": "64",
+      "ann2snn_E_best_acc": 26.89
+    },
+    {
+      "subject": 6,
+      "n_E_raw_trials": 288,
+      "n_E_kept": 267,
+      "eegnet_E_acc": 41.2,
+      "ann2snn_E_by_T": {
+        "8": 28.84,
+        "16": 35.21,
+        "32": 38.58,
+        "64": 38.95
+      },
+      "ann2snn_E_best_T": "64",
+      "ann2snn_E_best_acc": 38.95
+    },
+    {
+      "subject": 7,
+      "n_E_raw_trials": 288,
+      "n_E_kept": 282,
+      "eegnet_E_acc": 59.57,
+      "ann2snn_E_by_T": {
+        "8": 68.09,
+        "16": 63.83,
+        "32": 64.54,
+        "64": 61.7
+      },
+      "ann2snn_E_best_T": "8",
+      "ann2snn_E_best_acc": 68.09
+    },
+    {
+      "subject": 8,
+      "n_E_raw_trials": 288,
+      "n_E_kept": 276,
+      "eegnet_E_acc": 76.09,
+      "ann2snn_E_by_T": {
+        "8": 53.99,
+        "16": 63.41,
+        "32": 73.19,
+        "64": 74.64
+      },
+      "ann2snn_E_best_T": "64",
+      "ann2snn_E_best_acc": 74.64
+    },
+    {
+      "subject": 9,
+      "n_E_raw_trials": 288,
+      "n_E_kept": 145,
+      "eegnet_E_acc": 75.86,
+      "ann2snn_E_by_T": {
+        "8": 66.9,
+        "16": 71.72,
+        "32": 72.41,
+        "64": 74.48
+      },
+      "ann2snn_E_best_T": "64",
+      "ann2snn_E_best_acc": 74.48
+    }
+  ]
+}
